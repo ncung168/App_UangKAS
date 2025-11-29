@@ -1,0 +1,66 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.uangkas.driverhelper"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+8-->/data/data/com.termux/files/home/App_UangKAS/android/app/src/main/AndroidManifest.xml
+9        android:targetSdkVersion="31" />
+9-->/data/data/com.termux/files/home/App_UangKAS/android/app/src/main/AndroidManifest.xml
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/data/data/com.termux/files/home/App_UangKAS/android/app/src/main/AndroidManifest.xml:3:5-67
+11-->/data/data/com.termux/files/home/App_UangKAS/android/app/src/main/AndroidManifest.xml:3:22-64
+12
+13    <application
+13-->/data/data/com.termux/files/home/App_UangKAS/android/app/src/main/AndroidManifest.xml:4:5-11:19
+14        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+14-->[androidx.core:core:1.7.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/37c09ff1b7054f14abf2ddabea3e4f85/transformed/core-1.7.0/AndroidManifest.xml:24:18-86
+15        android:icon="@mipmap/ic_launcher"
+15-->/data/data/com.termux/files/home/App_UangKAS/android/app/src/main/AndroidManifest.xml:4:43-77
+16        android:label="Uang KAS" >
+16-->/data/data/com.termux/files/home/App_UangKAS/android/app/src/main/AndroidManifest.xml:4:18-42
+17        <activity
+17-->/data/data/com.termux/files/home/App_UangKAS/android/app/src/main/AndroidManifest.xml:5:9-10:20
+18            android:name="com.uangkas.driverhelper.MainActivity"
+18-->/data/data/com.termux/files/home/App_UangKAS/android/app/src/main/AndroidManifest.xml:5:19-47
+19            android:exported="true" >
+19-->/data/data/com.termux/files/home/App_UangKAS/android/app/src/main/AndroidManifest.xml:5:48-71
+20            <intent-filter>
+20-->/data/data/com.termux/files/home/App_UangKAS/android/app/src/main/AndroidManifest.xml:6:13-9:29
+21                <action android:name="android.intent.action.MAIN" />
+21-->/data/data/com.termux/files/home/App_UangKAS/android/app/src/main/AndroidManifest.xml:7:17-69
+21-->/data/data/com.termux/files/home/App_UangKAS/android/app/src/main/AndroidManifest.xml:7:25-66
+22
+23                <category android:name="android.intent.category.LAUNCHER" />
+23-->/data/data/com.termux/files/home/App_UangKAS/android/app/src/main/AndroidManifest.xml:8:17-77
+23-->/data/data/com.termux/files/home/App_UangKAS/android/app/src/main/AndroidManifest.xml:8:27-74
+24            </intent-filter>
+25        </activity>
+26
+27        <provider
+27-->[androidx.emoji2:emoji2:1.0.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/7733c690782bd58b970b1fec51d31c14/transformed/jetified-emoji2-1.0.0/AndroidManifest.xml:26:9-34:20
+28            android:name="androidx.startup.InitializationProvider"
+28-->[androidx.emoji2:emoji2:1.0.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/7733c690782bd58b970b1fec51d31c14/transformed/jetified-emoji2-1.0.0/AndroidManifest.xml:27:13-67
+29            android:authorities="com.uangkas.driverhelper.androidx-startup"
+29-->[androidx.emoji2:emoji2:1.0.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/7733c690782bd58b970b1fec51d31c14/transformed/jetified-emoji2-1.0.0/AndroidManifest.xml:28:13-68
+30            android:exported="false" >
+30-->[androidx.emoji2:emoji2:1.0.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/7733c690782bd58b970b1fec51d31c14/transformed/jetified-emoji2-1.0.0/AndroidManifest.xml:29:13-37
+31            <meta-data
+31-->[androidx.emoji2:emoji2:1.0.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/7733c690782bd58b970b1fec51d31c14/transformed/jetified-emoji2-1.0.0/AndroidManifest.xml:31:13-33:52
+32                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+32-->[androidx.emoji2:emoji2:1.0.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/7733c690782bd58b970b1fec51d31c14/transformed/jetified-emoji2-1.0.0/AndroidManifest.xml:32:17-75
+33                android:value="androidx.startup" />
+33-->[androidx.emoji2:emoji2:1.0.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/7733c690782bd58b970b1fec51d31c14/transformed/jetified-emoji2-1.0.0/AndroidManifest.xml:33:17-49
+34            <meta-data
+34-->[androidx.lifecycle:lifecycle-process:2.4.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/f5bf95eb83c9a11a0046168de896ab0f/transformed/jetified-lifecycle-process-2.4.0/AndroidManifest.xml:31:13-33:52
+35                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+35-->[androidx.lifecycle:lifecycle-process:2.4.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/f5bf95eb83c9a11a0046168de896ab0f/transformed/jetified-lifecycle-process-2.4.0/AndroidManifest.xml:32:17-78
+36                android:value="androidx.startup" />
+36-->[androidx.lifecycle:lifecycle-process:2.4.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/f5bf95eb83c9a11a0046168de896ab0f/transformed/jetified-lifecycle-process-2.4.0/AndroidManifest.xml:33:17-49
+37        </provider>
+38    </application>
+39
+40</manifest>
